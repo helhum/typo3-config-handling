@@ -32,7 +32,7 @@ readonly class Typo3SiteConfiguration extends SiteConfiguration
     ) {
         parent::__construct(
             $configPath,
-            $siteSettingsFactory,
+            new Typo3SiteSettingsFactory($siteSettingsFactory),
             $setRegistry,
             $eventDispatcher,
             $cache,

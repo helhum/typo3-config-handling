@@ -30,7 +30,7 @@ class Typo3SiteConfigurationV13 extends SiteConfiguration
     ) {
         parent::__construct(
             $configPath,
-            $siteSettingsFactory,
+            new Typo3SiteSettingsFactory($siteSettingsFactory),
             $setRegistry,
             $eventDispatcher,
             $cache,
